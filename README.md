@@ -233,7 +233,7 @@ The name of the generated file is passed back by the Charts tools to the calling
 
 You could also eliminate the Image Server by configuring the Charts tools to write to the Streamlit static folder.  The current architecture demonstrates how various UIs could be used.
 
-A basic im-memory cache layer is in front of the yFinance and Charts tools, with a TTL of 30 minutes.  API calls to yFinance are rate limited.
+A basic in-memory cache layer is in front of the yFinance and Charts tools, with a TTL of 30 minutes.  API calls to yFinance are rate limited.
 
 ### Agent Object Model
 ```mermaid
@@ -479,7 +479,7 @@ OPENAI_API_KEY=your_openai_api_key_here
 
 3. **run start.sh sheel script**
 
-The first run will take a few minutes as it build sup the FAISS indexes.  Subsequent starts should be faster.
+The first run will take a few minutes as it builds up the FAISS indexes.  Subsequent starts should be faster.
 
 ```bash
 ./start.sh
