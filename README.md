@@ -227,7 +227,7 @@ flowchart TB
 
 
 
-A note onthe chart generation.  The Chart tools are creating basic bitmap charts with matplotlib, and writing them to a folder.  There is the a FastAPI build images server which offer a get to retrieve the chart.  Currently there is no clean up being done (it would make sense to cleanup files older than 30 minutes as that's the chache life for the Chart tools).
+A note onthe chart generation.  The Chart tools are creating basic bitmap charts with matplotlib, and writing them to a folder.  There is a FastAPI build images server which offer a get to retrieve the chart.  Currently there is no clean up being done (it would make sense to cleanup files older than 30 minutes as that's the chache life for the Chart tools).
 
 The name of the generated file is passed back by the Charts tools to the calling agent.  This can then be used by the UI to construct IMG elements that reference the charts on the image server.  A future enhancement would be to pass back the data used to construct the charts and allow the UI to build more sophisticated charts (e.g., Chartly).
 
