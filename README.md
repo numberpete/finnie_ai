@@ -1131,12 +1131,12 @@ Run Monte Carlo simulation on portfolio.
 ```
 
 **Assumptions:**
-- Equities: 10% annual return, 15% volatility
-- Fixed Income: 4% return, 5% volatility
-- Real Estate: 6% return, 10% volatility
-- Cash: 2% return, 1% volatility
-- Commodities: 5% return, 20% volatility
-- Crypto: 15% return, 50% volatility
+- Equities: 8.5% annual return, 19% volatility
+- Fixed Income: 4% return, 6% volatility
+- Real Estate: 6% return, 15% volatility
+- Cash: 2.5% return, 1% volatility
+- Commodities: 5% return, 16% volatility
+- Crypto: 20% return, 75% volatility
 
 ---
 
